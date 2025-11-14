@@ -1,0 +1,13 @@
+# Build artifacts
+*.exe
+*.out
+/.build_flag
+
+# Generated data dumps
+/output.json
+/output.json.out
+/reddit_jokes.json
+/reddit_jokes.json.out
+
+# Local tooling config
+.vscode/
